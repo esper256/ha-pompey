@@ -1,5 +1,5 @@
 ARG POMPEY_IMAGE=localhost/pompey:foundation
-FROM ghcr.io/home-assistant/base@sha256:58422480a299b16b6ea376c2167463206d430619ed02b40cd687c8bd6875519e AS tools
+FROM ghcr.io/home-assistant/base@sha256:5021aac8a4b7f2a1397e23a9749dfe9f736463ffa471df6b200216c68d530fe6 AS tools
 RUN apk add --no-cache openssl py3-yaml shellcheck iputils
 FROM ${POMPEY_IMAGE}
 # Tools use their own loader/libraries. No shipped runtime library is upgraded.
