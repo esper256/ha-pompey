@@ -20,29 +20,29 @@
       }
     },
     "Prowlarr": {
-      "version": "v3.0.2.5780",
+      "version": "v3.1.0.5799",
       "artifacts": {
         "linuxmusl-amd64": {
-          "url": "https://github.com/Prowlarr/Prowlarr/releases/download/v3.0.2.5780/Prowlarr.master.3.0.2.5780.linux-musl-core-x64.tar.gz",
-          "sha256": "ce00f1407ef0d7f5fb68312381d529eadc02f152a691b4147e8de6d59c02b796"
+          "url": "https://github.com/Prowlarr/Prowlarr/releases/download/v3.1.0.5799/Prowlarr.master.3.1.0.5799.linux-musl-core-x64.tar.gz",
+          "sha256": "7d00d1949deed6394d2aef6cb7f9e8f4a8fd4e78012b88a773e82917fd62387f"
         }
       }
     },
     "recyclarr": {
-      "version": "v8.8.1",
+      "version": "v9.0.0",
       "artifacts": {
         "linuxmusl-amd64": {
-          "url": "https://github.com/recyclarr/recyclarr/releases/download/v8.8.1/recyclarr-linux-musl-x64.tar.xz",
-          "sha256": "0be88912321fb7fc14fbb7e9216e9ea14d4b7b1d3c1fc0283e8a2fcc2927e26d"
+          "url": "https://github.com/recyclarr/recyclarr/releases/download/v9.0.0/recyclarr-linux-musl-x64.tar.xz",
+          "sha256": "c67013f9cd3f2c14290e536d761f2769f1e44428ca58320d83ccfbee8e7a60b1"
         }
       }
     },
     "qbittorrent-nox": {
-      "version": "release-5.3.0_v2.1.2",
+      "version": "release-5.3.1_v2.1.3",
       "artifacts": {
         "linuxmusl-amd64": {
-          "url": "https://github.com/userdocs/qbittorrent-nox-static/releases/download/release-5.3.0_v2.1.2/x86_64-qbittorrent-nox",
-          "sha256": "563e695a2b830e62e627e1ae403bcfcc494e444d5cabb5ecc1e09907353d8ed5"
+          "url": "https://github.com/userdocs/qbittorrent-nox-static/releases/download/release-5.3.1_v2.1.3/x86_64-qbittorrent-nox",
+          "sha256": "afbea1e33bf91e32492a63ed2b193c9c9354b8a96f2a43292b15822ab3c6ee46"
         }
       }
     },
@@ -61,7 +61,7 @@
     }
   },
   "resources": {
-    "trash_guides": "83934a3e72b1950bffe14ca2ce743ce3de6b6b93",
+    "trash_guides": "a4a5b7213158dfd02a093fbaf63ddc7054bf4f58",
     "config_templates": "89eebadd429952069182a22930af4d768cacda36"
   }
 }
