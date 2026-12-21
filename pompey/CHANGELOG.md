@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.6.10
+
+- Update Radarr: v7.0.3.10918 → v7.1.2.11103.
+- Update Prowlarr: v3.0.2.5780 → v3.2.1.5871.
+- Update recyclarr: v8.8.1 → v9.2.0.
+- Update qbittorrent-nox: release-5.3.0_v2.1.2 → release-5.3.1_v2.1.3.
+- Update dotnet: 10.0.15 → 10.0.16.
+- Update quality-resources: trash_guides 83934a3e72b1, config_templates 89eebadd4299 → trash_guides e9da19eb4f2e, config_templates 89eebadd4299.
+
 ## 0.6.9
 
 - Update Prowlarr: v2.7.0.5723 → v3.0.2.5780.

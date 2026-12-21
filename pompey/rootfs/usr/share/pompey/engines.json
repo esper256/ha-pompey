@@ -2,11 +2,11 @@
   "schema": 1,
   "engines": {
     "Radarr": {
-      "version": "v7.0.3.10918",
+      "version": "v7.1.2.11103",
       "artifacts": {
         "linuxmusl-amd64": {
-          "url": "https://github.com/Radarr/Radarr/releases/download/v7.0.3.10918/Radarr.master.7.0.3.10918.linux-musl-core-x64.tar.gz",
-          "sha256": "14a1dc7737dd57955f1136a3fc90e0735f48c5eda7823ecb59eb00b5a9f8ecc7"
+          "url": "https://github.com/Radarr/Radarr/releases/download/v7.1.2.11103/Radarr.master.7.1.2.11103.linux-musl-core-x64.tar.gz",
+          "sha256": "6d23340b64319ed37b330db478c232148c6496c5742459daef09b36eb4e3f07f"
         }
       }
     },
@@ -20,29 +20,29 @@
       }
     },
     "Prowlarr": {
-      "version": "v3.0.2.5780",
+      "version": "v3.2.1.5871",
       "artifacts": {
         "linuxmusl-amd64": {
-          "url": "https://github.com/Prowlarr/Prowlarr/releases/download/v3.0.2.5780/Prowlarr.master.3.0.2.5780.linux-musl-core-x64.tar.gz",
-          "sha256": "ce00f1407ef0d7f5fb68312381d529eadc02f152a691b4147e8de6d59c02b796"
+          "url": "https://github.com/Prowlarr/Prowlarr/releases/download/v3.2.1.5871/Prowlarr.master.3.2.1.5871.linux-musl-core-x64.tar.gz",
+          "sha256": "750c720508f1e25c2a3b25ae1dfbf3b61ffee3b1410d4aa744b86c0652242686"
         }
       }
     },
     "recyclarr": {
-      "version": "v8.8.1",
+      "version": "v9.2.0",
       "artifacts": {
         "linuxmusl-amd64": {
-          "url": "https://github.com/recyclarr/recyclarr/releases/download/v8.8.1/recyclarr-linux-musl-x64.tar.xz",
-          "sha256": "0be88912321fb7fc14fbb7e9216e9ea14d4b7b1d3c1fc0283e8a2fcc2927e26d"
+          "url": "https://github.com/recyclarr/recyclarr/releases/download/v9.2.0/recyclarr-linux-musl-x64.tar.xz",
+          "sha256": "a459c4e5e75e64eb03e2edaba47bcdc8109354cb052115523fbb34caabf6f28e"
         }
       }
     },
     "qbittorrent-nox": {
-      "version": "release-5.3.0_v2.1.2",
+      "version": "release-5.3.1_v2.1.3",
       "artifacts": {
         "linuxmusl-amd64": {
-          "url": "https://github.com/userdocs/qbittorrent-nox-static/releases/download/release-5.3.0_v2.1.2/x86_64-qbittorrent-nox",
-          "sha256": "563e695a2b830e62e627e1ae403bcfcc494e444d5cabb5ecc1e09907353d8ed5"
+          "url": "https://github.com/userdocs/qbittorrent-nox-static/releases/download/release-5.3.1_v2.1.3/x86_64-qbittorrent-nox",
+          "sha256": "ed7d36084fb8aaa58bb2183562aebd5965eb6f645199e784e7984c148cc9a6ad"
         }
       }
     },
@@ -51,17 +51,17 @@
       "image": "ghcr.io/seerr-team/seerr@sha256:aadee014b40e28cf9aa4928bc9d1183a6eb08f8c44d543cddc9efdcb16549be2"
     },
     "dotnet": {
-      "version": "10.0.15",
+      "version": "10.0.16",
       "artifacts": {
         "linuxmusl-amd64": {
-          "url": "https://builds.dotnet.microsoft.com/dotnet/Runtime/10.0.15/dotnet-runtime-10.0.15-linux-musl-x64.tar.gz",
-          "sha512": "dca559d4265deac0a1f16f9f4e31a75f2210a71ff6f62b0131cf0dabdececca193c8a7eaf5a1bf4291b44b0afb13953b24ba1d8e58acd0bf80eb3f148c23594e"
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Runtime/10.0.16/dotnet-runtime-10.0.16-linux-musl-x64.tar.gz",
+          "sha512": "29d40a61bb25799a0e5da447eb177d1e39eaf3b11a7f84bffe37be49fa5ca96afc1891c7fdaa871cb053063c164fb7bc1ef825f1f935d2b41cd27b27995b5e4b"
         }
       }
     }
   },
   "resources": {
-    "trash_guides": "83934a3e72b1950bffe14ca2ce743ce3de6b6b93",
+    "trash_guides": "e9da19eb4f2e6c895115f72e04744b0739dd5781",
     "config_templates": "89eebadd429952069182a22930af4d768cacda36"
   }
 }
